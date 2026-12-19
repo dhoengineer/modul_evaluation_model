@@ -16,7 +16,7 @@ membandingkan Logistic Regression dan K-Nearest Neighbors.
 
 ## Instalasi
 ```bash
-git clone https://github.com/USERNAME/modul_evaluation_model.git
+git https://github.com/dhoengineer/modul_evaluation_model.git
 cd modul_evaluation_model
 pip install -r requirements.txt
 ```
@@ -36,4 +36,4 @@ python model_evaluation.py
 MIT License
 
 ## Penulis
-Nama Anda - [GitHub](https://github.com/USERNAME)
+M. Ridho Alfaridzi Nasution - [dhoengineer]
